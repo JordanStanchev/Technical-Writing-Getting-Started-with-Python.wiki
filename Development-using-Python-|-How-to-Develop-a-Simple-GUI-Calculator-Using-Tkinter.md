@@ -1,46 +1,70 @@
 # Tutorial: How to Developer a Simple Calculator App Using Tkinter
-## Tutorial Overview
+## Overview
 
 Python offers multiple options for developing a Graphical User Interface (GUI). 
 
 One of the most commonly used methods is Tkinter. Tkinter is a standard Python interface to the Tk GUI toolkit shipped with Python. 
 Python with Tkinter outputs a fast and easy way to create a GUI application. Creating a GUI using Tkinter is also a simple task.
 
-In this tutorial, you will have to perform these steps to create a sample calculator application using Tkinter:
-1.	Importing the module – tkinter
-2.	Create the main window (container)
-3.	Add any number of widgets to the main window
+In this tutorial, you will create a GUI-based simple calculator using the Python Tkinter module, which can perform basic arithmetic operations:
+* addition, 
+* subtraction, 
+* multiplication, 
+* and division.
+
+As preparation for using the tutorial, you need to set up and configure Anaconda as your working environment. For more information, see xxxx.
+
+To create the application, you will have to perform these steps:
+1.	Importing the module – Tkinter.
+2.	Create the main window (container) of the app.
+3.	Add widgets to the main window.
 4.	Apply the event Trigger on the widgets.
-Below is what the GUI looks like:
+
+At the end of the tutorial, you will have a fully functional simple calculator app, with a GUI that looks like this:
 
 ![Sample GUI Interface ](https://github.com/JordanStanchev/Technical-Writing-Getting-Started-with-Python/blob/52fd47d3b4454a36288a192483b782ac099b021f/Picture1.png)
 
+## Step 1: Importing the module – Tkinter
 
-Prerequisite: [Tkinter Introduction](https://www.geeksforgeeks.org/python-gui-tkinter/amp/), [lambda function](https://www.geeksforgeeks.org/python-lambda-anonymous-functions-filter-map-reduce/amp/) 
+### Overview
 
+In this step, you import the Tkiner modules to use to develop the calculator app. See [Tkinter Introduction](https://www.geeksforgeeks.org/python-gui-tkinter/amp/), and [lambda function](https://www.geeksforgeeks.org/python-lambda-anonymous-functions-filter-map-reduce/amp/). 
 
-
-  
-Let’s create a GUI-based simple calculator using the Python Tkinter module, which can perform basic arithmetic operations addition, subtraction, multiplication, and division.
+### Steps
 1.	The code starts by importing the necessary modules.
 2.	The tkinter module provides all the basic functionality for creating graphical user interfaces.
-3.	Next, we create a global variable called expression which will store the result of the calculation.
-4.	We also create two functions to update and evaluate the expression.
-5.	Finally, we write driver code to initialize and manage our GUI window.
-6.	In order to create a simple calculator, we first need to define an expression variable.
-7.	This is done by using the global keyword and assigning it an empty string value ( “” ).
-8.	Next, we create two functions to update and evaluate the expression.
-9.	The press function updates the contents of the text entry box while equalpress evaluates the final result of the calculation.
-10.	We next need to create a table-like structure in which our widgets will be placed.
-11.	We do this by using grid method which takes three arguments: columnspan , ipadx , and rowspan .
-12.	These parameters specify how many columns wide, how many rows high, and how many columns per row respectively should be used in our table layout.
-13.	We set columnspan to 4 , meaning that there will be four columns in our table, iPad width divided by 2 (70), multiplied by 1 for each row in our table (iPad height divided
-14.	The code creates a simple calculator using the Tkinter module.
-15.	First, the code imports everything from the Tkinter module.
-16.	Next, the code creates two global variables: expression and total.
-17.	The press() function is used to update the expression variable in the text entry box.
-18.	The equalpress() function is used to evaluate the final expression.
-19.	Finally, the clear() function is used to clear the contents of the text entry box.
+
+### Result
+The Tkiner module is imported and ready for use. 
+
+## Step 2: Create the Main Window (Container) of the App
+
+### Overview
+In this sept, create a global variable called _expression_ which will store the result of the calculation. Create 2 functions to update and evaluate the _expression_. Write driver code to initialize and manage the GUI window.
+
+### Steps
+1. Define an expression variable. Use the global keyword and assign it an empty string value ( “” ).
+2. Create 2 functions to update and evaluate the expression.
+2.1. The _press_ function updates the contents of the text entry box 
+2.2. The _equalpress_ function evaluates the final result of the calculation.
+
+## Step 3: Add widgets to the main window
+### Overview
+In this step, create a table-like structure in which the widgets will be placed. You do this by using the _grid_ method which takes three arguments: 
+1. columnspan,
+2. ipadx, 
+3. and rowspan.
+
+These parameters specify how many columns wide, how many rows high, and how many columns per row respectively should be used in the table layout.
+
+Set columnspan to 4, meaning that there will be four columns in our table, iPad width divided by 2 (70), multiplied by 1 for each row in the table.
+
+The code creates a simple calculator using the Tkinter module. 
+
+First, the code imports everything from the Tkinter module. Next, the code creates two global variables: expression and total. The press() function is used to update the expression variable in the text entry box. The equalpress() function is used to evaluate the final expression.
+
+Finally, the clear() function is used to clear the contents of the text entry box.
+
 20.	Next, the driver code is created.
 21.	In this code, if __name__ == “__main__”: is executed which will create a GUI window and set its background color to light green and its title to Simple Calculator.
 22.	Next, the geometry() method is used to set the size of the GUI window (270
