@@ -1,12 +1,21 @@
-Python | Simple GUI calculator using Tkinter
-Prerequisite: [Tkinter Introduction](https://www.geeksforgeeks.org/python-gui-tkinter/amp/), [lambda function](https://www.geeksforgeeks.org/python-lambda-anonymous-functions-filter-map-reduce/amp/) 
-Python offers multiple options for developing a GUI (Graphical User Interface). Out of all the GUI methods, Tkinter is the most commonly used method. It is a standard Python interface to the Tk GUI toolkit shipped with Python. Python with Tkinter outputs the fastest and easiest way to create GUI applications. Creating a GUI using Tkinter is an easy task.
+# Tutorial: How to Developer a Simple GUI Calculator Using Tkinter
+## Tutorial Overview
+
+Python offers multiple options for developing a Graphical User Interface (GUI). One of the most commonly used methods is Tkinter. Tkinter is a standard Python interface to the Tk GUI toolkit shipped with Python. 
+
+Python with Tkinter outputs a fast and easy way to create a GUI application. Creating a GUI using Tkinter is also a simple task.
+
 To create a Tkinter:
 1.	Importing the module – tkinter
 2.	Create the main window (container)
 3.	Add any number of widgets to the main window
 4.	Apply the event Trigger on the widgets.
 Below is what the GUI looks like:
+
+
+
+
+Prerequisite: [Tkinter Introduction](https://www.geeksforgeeks.org/python-gui-tkinter/amp/), [lambda function](https://www.geeksforgeeks.org/python-lambda-anonymous-functions-filter-map-reduce/amp/) 
 
 
 
