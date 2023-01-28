@@ -5,6 +5,7 @@ On this page, you will find the complementary content and instructor's samples f
 ## Documentation Sample
 
 Sample tutorial that you can follow that guides you through the steps to develop a Python application as a software developer.
-To develop such content, as a technical writer you will usually have some raw developer's documentation to guide you through the high-levels steps of your content:
+To develop such content, as a technical writer you will usually have some raw developer's documentation to guide you through the high-level steps of your content:
+[raw documentation sample](https://github.com/JordanStanchev/Technical-Writing-Getting-Started-with-Python/blob/ac89d9c31b0d490260ec5f0eda4620ec6a13aead/raw%20documentation.pdf)
 
-Basis documentation 
+Your goal is to turn this draft into instructions that the target audience of developers can easily follow:
