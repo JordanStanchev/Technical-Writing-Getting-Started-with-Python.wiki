@@ -1,4 +1,4 @@
-# Tutorial: How to Developer a Simple GUI Calculator Using Tkinter
+# Tutorial: How to Developer a Simple Calculator App Using Tkinter
 ## Tutorial Overview
 
 Python offers multiple options for developing a Graphical User Interface (GUI). 
