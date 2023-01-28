@@ -1,18 +1,19 @@
 # Tutorial: How to Developer a Simple GUI Calculator Using Tkinter
 ## Tutorial Overview
 
-Python offers multiple options for developing a Graphical User Interface (GUI). One of the most commonly used methods is Tkinter. Tkinter is a standard Python interface to the Tk GUI toolkit shipped with Python. 
+Python offers multiple options for developing a Graphical User Interface (GUI). 
 
+One of the most commonly used methods is Tkinter. Tkinter is a standard Python interface to the Tk GUI toolkit shipped with Python. 
 Python with Tkinter outputs a fast and easy way to create a GUI application. Creating a GUI using Tkinter is also a simple task.
 
-To create a Tkinter:
+In this tutorial, you will have to perform these steps to create a sample calculator application using Tkinter:
 1.	Importing the module – tkinter
 2.	Create the main window (container)
 3.	Add any number of widgets to the main window
 4.	Apply the event Trigger on the widgets.
 Below is what the GUI looks like:
 
-
+![Sample GUI Interface ](https://github.com/JordanStanchev/Technical-Writing-Getting-Started-with-Python/blob/52fd47d3b4454a36288a192483b782ac099b021f/Picture1.png)
 
 
 Prerequisite: [Tkinter Introduction](https://www.geeksforgeeks.org/python-gui-tkinter/amp/), [lambda function](https://www.geeksforgeeks.org/python-lambda-anonymous-functions-filter-map-reduce/amp/) 
