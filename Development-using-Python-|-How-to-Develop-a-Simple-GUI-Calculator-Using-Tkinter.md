@@ -12,7 +12,7 @@ In this tutorial, you will create a GUI-based simple calculator using the Python
 * multiplication, 
 * and division.
 
-As preparation for using the tutorial, you need to set up and configure Anaconda as your working environment. For more information, see xxxx.
+As preparation for using the tutorial, you need to set up Jupyter as your working environment. For more information, see (https://jupyter.org/install).
 
 To create the application, you will have to perform these steps:
 1.	Importing the module – Tkinter.
