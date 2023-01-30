@@ -31,8 +31,8 @@ At the end of the tutorial, you will have a fully functional simple calculator a
 In this step, you import the Tkiner modules to use to develop the calculator app. See [Tkinter Introduction](https://www.geeksforgeeks.org/python-gui-tkinter/amp/), and [lambda function](https://www.geeksforgeeks.org/python-lambda-anonymous-functions-filter-map-reduce/amp/). 
 
 ### Steps
-1.	The code starts by importing the necessary modules.
-2.	The tkinter module provides all the basic functionality for creating graphical user interfaces.
+1.	The code starts by importing importing everything from the Tkinter module. Code used is "from tkinter import * "
+2.	The tkinter module provides all the basic functionality for creating graphical user interfaces. 
 
 ### Result
 The Tkiner module is imported and ready for use. 
@@ -40,13 +40,32 @@ The Tkiner module is imported and ready for use.
 ## Step 2: Create the Main Window (Container) of the App
 
 ### Overview
-In this sept, create a global variable called _expression_ which will store the result of the calculation. Create 2 functions to update and evaluate the _expression_. Write driver code to initialize and manage the GUI window.
+In this sept, create a global variable called _expression_ which will store the result of the calculation. Create two functions named "press" and "equalpress" to update and evaluate the _expression_. Write "clear" function to clear the contents of the text box. Write driver code to initialize and manage the GUI window. 
 
 ### Steps
 1. Define an expression variable. Use the global keyword and assign it an empty string value ( “” ).
-2. Create 2 functions to update and evaluate the expression.
-2.1. The _press_ function updates the contents of the text entry box 
-2.2. The _equalpress_ function evaluates the final result of the calculation.
+2. Create two functions to update and evaluate the expression.
+2.1. The _press_ function is used to update the contents of the text entry box with the help of "set" function. 
+2.2. The _equalpress_ function evaluates the final result of the calculation. It has used "try" method to catch exceptions like division errors and handlining with zero.
+3. The clear() function is used to clear the contents of the text entry box.
+4. Driver code is created.
+"if __name__ == "__main__":
+    # create a GUI window
+    gui = Tk()
+ 
+    # set the background colour of GUI window
+    gui.configure(background="light green")
+ 
+    # set the title of GUI window
+    gui.title("Simple Calculator")"
+In this code, if __name__ == “__main__”: is executed it will create a GUI window and set its background color to light green and its title to "Simple Calculator".
+
+The geometry() method is used to set the size of the GUI window:
+" # set the configuration of GUI window
+    gui.geometry("270x150")"
+### Result
+The main window (container of the application) is created and ready for use. 
+
 
 ## Step 3: Add widgets to the main window
 ### Overview
@@ -57,35 +76,22 @@ In this step, create a table-like structure in which the widgets will be placed.
 
 These parameters specify how many columns wide, how many rows high, and how many columns per row respectively should be used in the table layout.
 
-Set columnspan to 4, meaning that there will be four columns in our table, iPad width divided by 2 (70), multiplied by 1 for each row in the table.
+### Steps
+1. Button object are created which has properties for text, font, background color, and command; and a grid object. Separate button is created to shown numbers from 0 to 9 alongwith calculation buttons for addition, subtraction, multiplication and division operation.Moreover,equal, clear and decimal buttons are also created to complete the widgets of the calculator.
+2. Set columnspan to 4, meaning that there will be four columns in our table, with height of 1 and width of 7 and red background color. 
 
-The code creates a simple calculator using the Tkinter module. 
+### Result
+All widgets are created and ready to use in our application. 
 
-First, the code imports everything from the Tkinter module. Next, the code creates two global variables: expression and total. The press() function is used to update the expression variable in the text entry box. The equalpress() function is used to evaluate the final expression.
+## Step 4: Apply event Trigger to the widgets
+### Overview
+In this sept, user triggers any event by clicking any button on the calculator.
 
-Finally, the clear() function is used to clear the contents of the text entry box.
-
-Next, the driver code is created.
-`code to come here`
-In this code, if __name__ == “__main__”: is executed it will create a GUI window and set its background color to light green and its title to "Simple Calculator".
-
-The geometry() method is used to set the size of the GUI window:
-`code to come here`
-
-The code starts with a few basic objects: a Button object, which has properties for text, font, background color, and command; and a grid object.
-
-The first 3 buttons (button1 through button3) each have their own individual commands associated with them.
-
-When the user clicks on one of these buttons, the corresponding command is executed.
-
-For example, when the user clicks on button1, its command is to press the number 1 key.
-when the user clicks on button2’s command, it will be to press the number 2 key; and so on.
-
-Similarly, when the user clicks on button4’s command (to increase the value by 1), its grid row and column values will be set to 3 and 0 respectively.
-And finally when clicking on button5’s command (to decrease the value by 1), its grid row and column values will be set to 2 and 1 respectively.
-
-The code creates 7 buttons, each with its own function.
-When the user presses one of the buttons, the corresponding command is executed:
+### Steps
+ The corresponding command is executed when the user clicks on one of these buttons.
 1. The first button, button1, has the function press(1). When clicked, this button will execute the code lambda: press(1).
 2. The second button, button2, has the function press(2), and so on.
 3. When all seven buttons have been clicked, their functions will be executed in order.
+
+### Result
+Our application is in use by the user and the calculator is working to add, subtract, multiply, and divide any value. 
