@@ -31,7 +31,7 @@ At the end of the tutorial, you will have a fully functional simple calculator a
 In this step, you import the Tkiner modules to use to develop the calculator app. See [Tkinter Introduction](https://www.geeksforgeeks.org/python-gui-tkinter/amp/), and [lambda function](https://www.geeksforgeeks.org/python-lambda-anonymous-functions-filter-map-reduce/amp/). 
 
 ### Steps
-1.	The code starts by importing importing everything from the Tkinter module. Code used is "from tkinter import * "
+1.	The code starts by importing everything from the Tkinter module. Code used is "from tkinter import * "
 2.	The tkinter module provides all the basic functionality for creating graphical user interfaces. 
 
 ### Result
@@ -50,13 +50,13 @@ In this sept, create a global variable called _expression_ which will store the 
 3. The clear() function is used to clear the contents of the text entry box.
 4. Driver code is created.
 "if __name__ == "__main__":
-    # create a GUI window
+    ####  create a GUI window
     gui = Tk()
  
-    # set the background colour of GUI window
+    ####  set the background colour of GUI window
     gui.configure(background="light green")
  
-    # set the title of GUI window
+    ####  set the title of GUI window
     gui.title("Simple Calculator")"
 In this code, if __name__ == “__main__”: is executed it will create a GUI window and set its background color to light green and its title to "Simple Calculator".
 
