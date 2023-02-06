@@ -1,4 +1,4 @@
-# Tutorial: How to Developer a Simple Calculator App Using Tkinter
+# Tutorial: How to Develope a Simple Calculator App Using Tkinter
 ## Overview
 
 Python offers multiple options for developing a Graphical User Interface (GUI). 
@@ -77,15 +77,15 @@ In this step, create a table-like structure in which the widgets will be placed.
 These parameters specify how many columns wide, how many rows high, and how many columns per row respectively should be used in the table layout.
 
 ### Steps
-1. Button object are created which has properties for text, font, background color, and command; and a grid object. Separate button is created to shown numbers from 0 to 9 alongwith calculation buttons for addition, subtraction, multiplication and division operation.Moreover,equal, clear and decimal buttons are also created to complete the widgets of the calculator.
-2. Set columnspan to 4, meaning that there will be four columns in our table, with height of 1 and width of 7 and red background color. 
+1. Button object are created which has properties for text, font, background color, and command; and a grid object. A separate button is created to shown numbers from 0 to 9 along with calculation buttons for addition, subtraction, multiplication, and division operation. Moreover, equal, clear, and decimal buttons are also created to complete the widgets of the calculator.
+2. Set columnspan to 4, meaning that there will be four columns in our table, with a height of 1 and width of 7 and red background color. 
 
 ### Result
 All widgets are created and ready to use in our application. 
 
 ## Step 4: Apply event Trigger to the widgets
 ### Overview
-In this sept, user triggers any event by clicking any button on the calculator.
+In this step, the user triggers any event by clicking any button on the calculator.
 
 ### Steps
  The corresponding command is executed when the user clicks on one of these buttons.
